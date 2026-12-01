@@ -52,6 +52,7 @@ based on merged pull requests. Search GitHub issues and pull requests for smalle
 - Ignore Debian base-image CVEs that have no fix in the image scan [#945](https://github.com/entur/lamassu/pull/945)
 - Scan the docker image with gha-security docker-scan [#946](https://github.com/entur/lamassu/pull/946)
 - Accept up to 100 Accept-Language locales [#947](https://github.com/entur/lamassu/pull/947)
+- build(deps): bump follow-redirects from 1.16.0 to 1.16.3 in /ui in the npm_and_yarn group across 1 directory [#918](https://github.com/entur/lamassu/pull/918)
 [](AUTOMATIC_CHANGELOG_PLACEHOLDER_DO_NOT_REMOVE)
 
 ## 1.2.0
