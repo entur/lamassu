@@ -18,20 +18,32 @@
 
 package org.entur.lamassu.config;
 
-import org.springframework.boot.tomcat.TomcatConnectorCustomizer;
-import org.springframework.context.annotation.Bean;
+import org.springframework.boot.tomcat.ConfigurableTomcatWebServerFactory;
+import org.springframework.boot.web.server.WebServerFactoryCustomizer;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.core.Ordered;
 
 @Configuration
-public class TomcatConfig {
+public class TomcatConfig
+  implements WebServerFactoryCustomizer<ConfigurableTomcatWebServerFactory>, Ordered {
 
   /**
    * Tomcat 11.0.27 rejects requests with more than 10 Accept-Language locales, and Spring
    * reads the locale on every request, so those clients got a 500. The header size limit
    * still bounds the parsing.
+   *
+   * Spring Boot 4.1.3 sets server.tomcat.max-locale-count (default 10) in a customizer that
+   * runs after TomcatConnectorCustomizer beans, so this has to run after Boot's customizer.
+   * A property would not work in production, where spring.config.location replaces the
+   * bundled application.properties.
    */
-  @Bean
-  TomcatConnectorCustomizer maxLocaleCountCustomizer() {
-    return connector -> connector.setMaxLocaleCount(100);
+  @Override
+  public void customize(ConfigurableTomcatWebServerFactory factory) {
+    factory.addConnectorCustomizers(connector -> connector.setMaxLocaleCount(100));
+  }
+
+  @Override
+  public int getOrder() {
+    return Ordered.LOWEST_PRECEDENCE;
   }
 }
