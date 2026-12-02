@@ -54,6 +54,7 @@ based on merged pull requests. Search GitHub issues and pull requests for smalle
 - Accept up to 100 Accept-Language locales [#947](https://github.com/entur/lamassu/pull/947)
 - build(deps): bump follow-redirects from 1.16.0 to 1.16.3 in /ui in the npm_and_yarn group across 1 directory [#918](https://github.com/entur/lamassu/pull/918)
 - Upgrade superpom to 7.7.0 and keep the Accept-Language locale limit at 100 [#958](https://github.com/entur/lamassu/pull/958)
+- chore: group minor and patch Dependabot updates [#959](https://github.com/entur/lamassu/pull/959)
 [](AUTOMATIC_CHANGELOG_PLACEHOLDER_DO_NOT_REMOVE)
 
 ## 1.2.0
