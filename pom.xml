@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.entur.ror</groupId>
         <artifactId>superpom</artifactId>
-        <version>7.7.0</version>
+        <version>7.7.1</version>
     </parent>
     <groupId>org.entur</groupId>
     <artifactId>lamassu</artifactId>
@@ -20,13 +20,13 @@
 
         <java.version>21</java.version>
 
-        <redisson.version>4.8.0</redisson.version>
+        <redisson.version>4.9.0</redisson.version>
         <embedded-redis.version>0.9.1</embedded-redis.version>
         <okhttp.version>5.5.1</okhttp.version>
         <kryo.version>5.7.1</kryo.version>
-        <gbfs-loader-java.version>5.0.0</gbfs-loader-java.version>
+        <gbfs-loader-java.version>5.0.1</gbfs-loader-java.version>
         <gbfs-validator-java.version>3.1.0</gbfs-validator-java.version>
-        <gbfs-mapper-java.version>3.0.2</gbfs-mapper-java.version>
+        <gbfs-mapper-java.version>3.0.3</gbfs-mapper-java.version>
         <prettier-java.version>2.1.0</prettier-java.version>
         <prettier-maven-plugin.version>0.22</prettier-maven-plugin.version>
         <plugin.prettier.goal>write</plugin.prettier.goal>
@@ -194,7 +194,7 @@
         <dependency>
             <groupId>org.wiremock</groupId>
             <artifactId>wiremock</artifactId>
-            <version>3.13.2</version>
+            <version>3.13.3</version>
             <scope>test</scope>
         </dependency>
         <dependency>
