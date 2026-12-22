@@ -30,6 +30,7 @@
         <prettier-java.version>2.1.0</prettier-java.version>
         <prettier-maven-plugin.version>0.22</prettier-maven-plugin.version>
         <plugin.prettier.goal>write</plugin.prettier.goal>
+        <janino.version>3.1.12</janino.version>
     </properties>
 
     <distributionManagement>
@@ -134,6 +135,7 @@
         <dependency>
             <groupId>org.codehaus.janino</groupId>
             <artifactId>janino</artifactId>
+            <version>${janino.version}</version>
             <scope>runtime</scope>
         </dependency>
         <dependency>
